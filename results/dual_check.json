@@ -1,0 +1,146 @@
+{
+ "n": 20,
+ "agree": 20,
+ "cases": [
+  {
+   "provider": "castai/castai",
+   "version": "10.5.1",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "hashicorp/cohesity",
+   "version": "1.0.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "glitchedmob/kaneo",
+   "version": "0.1.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "kupecloud/kupe",
+   "version": "1.27.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "hashicorp/mailgun",
+   "version": "0.4.3",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "netopschic/gns3",
+   "version": "3.0.0",
+   "core_leaf": "hard_init_break",
+   "second_path_leaf": "hard_init_break",
+   "agree": true
+  },
+  {
+   "provider": "uptimerobot/uptimerobot",
+   "version": "2.0.0",
+   "core_leaf": "hard_init_break",
+   "second_path_leaf": "hard_init_break",
+   "agree": true
+  },
+  {
+   "provider": "modus-agendi/anthropic-claude-managed-agents",
+   "version": "1.2.0",
+   "core_leaf": "hard_init_break",
+   "second_path_leaf": "hard_init_break",
+   "agree": true
+  },
+  {
+   "provider": "sumicare/kind",
+   "version": "1.2.0",
+   "core_leaf": "hard_init_break",
+   "second_path_leaf": "hard_init_break",
+   "agree": true
+  },
+  {
+   "provider": "apparentlymart/javascript",
+   "version": "0.0.1",
+   "core_leaf": "hard_init_break",
+   "second_path_leaf": "hard_init_break",
+   "agree": true
+  },
+  {
+   "provider": "matthewbaggett/git",
+   "version": "0.1.1",
+   "core_leaf": "verified_expired_or_revoked_key",
+   "second_path_leaf": "verified_expired_or_revoked_key",
+   "agree": true
+  },
+  {
+   "provider": "clevercloud/clevercloud",
+   "version": "3.2.0",
+   "core_leaf": "silent_skip_no_namespace_key",
+   "second_path_leaf": "silent_skip_no_namespace_key",
+   "agree": true
+  },
+  {
+   "provider": "gstotts/insightcloudsec",
+   "version": "0.5.0",
+   "core_leaf": "silent_skip_no_namespace_key",
+   "second_path_leaf": "silent_skip_no_namespace_key",
+   "agree": true
+  },
+  {
+   "provider": "pkerspe/databasus",
+   "version": "0.10.0",
+   "core_leaf": "silent_skip_no_namespace_key",
+   "second_path_leaf": "silent_skip_no_namespace_key",
+   "agree": true
+  },
+  {
+   "provider": "cloudamqp/cloudamqp",
+   "version": "1.53.0",
+   "core_leaf": "silent_skip_no_namespace_key",
+   "second_path_leaf": "silent_skip_no_namespace_key",
+   "agree": true
+  },
+  {
+   "provider": "ferentin-net/ferentin",
+   "version": "0.1.0",
+   "core_leaf": "silent_skip_no_namespace_key",
+   "second_path_leaf": "silent_skip_no_namespace_key",
+   "agree": true
+  },
+  {
+   "provider": "devopser-io/devopser",
+   "version": "0.1.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "cloudposse/awsutils",
+   "version": "0.21.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "dfns/glide",
+   "version": "1.0.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  },
+  {
+   "provider": "opentofu/cohesity",
+   "version": "1.0.0",
+   "core_leaf": "verified_valid_key",
+   "second_path_leaf": "verified_valid_key",
+   "agree": true
+  }
+ ]
+}

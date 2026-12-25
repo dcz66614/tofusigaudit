@@ -1,0 +1,253 @@
+{
+ "n": 16,
+ "agree": 16,
+ "annotator": "single annotator, LLM-assisted; all Track C cases",
+ "cases": [
+  {
+   "provider": "1898andco/armis-centrix",
+   "version": "1.2.0",
+   "subcause": "expired_since_signing",
+   "sig_created": "2026-03-13",
+   "key_expires": "2026-03-28",
+   "signing_fpr": "C60CF0D823FA776A6A3803892F9AC87C7752E25D",
+   "primary_fpr": "C60CF0D823FA776A6A3803892F9AC87C7752E25D",
+   "sums_lines": 15,
+   "key_files": [
+    "keys/1/1898andco/armis-centrix/provider-1759495947.asc"
+   ],
+   "agree": true,
+   "note": "1898andco/armis-centrix v1.2.0: SHA256SUMS 15 lines read; signature 2026-03-13 by C60CF0D823FA776A; key expiry 2026-03-28 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "american-cloud/cloudstack",
+   "version": "0.4.2",
+   "subcause": "expired_since_signing",
+   "sig_created": "2024-03-05",
+   "key_expires": "2026-02-18",
+   "signing_fpr": "BBA93AE45C747D43E786A8AC11FB071FC10EAE49",
+   "primary_fpr": "BBA93AE45C747D43E786A8AC11FB071FC10EAE49",
+   "sums_lines": 4,
+   "key_files": [
+    "keys/a/american-cloud/provider.asc"
+   ],
+   "agree": true,
+   "note": "american-cloud/cloudstack v0.4.2: SHA256SUMS 4 lines read; signature 2024-03-05 by BBA93AE45C747D43; key expiry 2026-02-18 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "atykhyy/js",
+   "version": "0.0.4",
+   "subcause": "expired_since_signing",
+   "sig_created": "2025-06-17",
+   "key_expires": "2026-05-04",
+   "signing_fpr": "EAAA04A28C48DFF24DA8B2D46CF377CD5879245F",
+   "primary_fpr": "EAAA04A28C48DFF24DA8B2D46CF377CD5879245F",
+   "sums_lines": 7,
+   "key_files": [
+    "keys/a/atykhyy/provider-1714838736.asc",
+    "keys/a/atykhyy/provider-1794214324.asc"
+   ],
+   "agree": true,
+   "note": "atykhyy/js v0.0.4: SHA256SUMS 7 lines read; signature 2025-06-17 by EAAA04A28C48DFF2; key expiry 2026-05-04 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "brightbox/brightbox",
+   "version": "3.4.4",
+   "subcause": "expired_since_signing",
+   "sig_created": "2023-11-16",
+   "key_expires": "2025-07-22",
+   "signing_fpr": "3EFAB2A4E7EA39902AA42CF486A01C78D276AC7C",
+   "primary_fpr": "3EFAB2A4E7EA39902AA42CF486A01C78D276AC7C",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/b/brightbox/provider.asc"
+   ],
+   "agree": true,
+   "note": "brightbox/brightbox v3.4.4: SHA256SUMS 14 lines read; signature 2023-11-16 by 3EFAB2A4E7EA3990; key expiry 2025-07-22 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "change-engine/git",
+   "version": "0.5.0",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-11-04",
+   "key_expires": "2025-03-07",
+   "signing_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "primary_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/c/change-engine/provider.asc"
+   ],
+   "agree": true,
+   "note": "change-engine/git v0.5.0: SHA256SUMS 14 lines read; signature 2026-11-04 by 9BC5F15EF100F214; key expiry 2025-03-07 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "change-engine/keycutter",
+   "version": "0.2.0",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-12-06",
+   "key_expires": "2025-03-07",
+   "signing_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "primary_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "sums_lines": 10,
+   "key_files": [
+    "keys/c/change-engine/provider.asc"
+   ],
+   "agree": true,
+   "note": "change-engine/keycutter v0.2.0: SHA256SUMS 10 lines read; signature 2026-12-06 by 9BC5F15EF100F214; key expiry 2025-03-07 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "change-engine/pbkdf2",
+   "version": "0.2.6",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-09-16",
+   "key_expires": "2025-03-07",
+   "signing_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "primary_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/c/change-engine/provider.asc"
+   ],
+   "agree": true,
+   "note": "change-engine/pbkdf2 v0.2.6: SHA256SUMS 14 lines read; signature 2026-09-16 by 9BC5F15EF100F214; key expiry 2025-03-07 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "change-engine/slack-app",
+   "version": "0.2.1",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-09-16",
+   "key_expires": "2025-03-07",
+   "signing_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "primary_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/c/change-engine/provider.asc"
+   ],
+   "agree": true,
+   "note": "change-engine/slack-app v0.2.1: SHA256SUMS 14 lines read; signature 2026-09-16 by 9BC5F15EF100F214; key expiry 2025-03-07 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "change-engine/slack-token",
+   "version": "0.1.5",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-09-16",
+   "key_expires": "2025-03-07",
+   "signing_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "primary_fpr": "9BC5F15EF100F21457FF8E8C5340E6D878FC9119",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/c/change-engine/provider.asc"
+   ],
+   "agree": true,
+   "note": "change-engine/slack-token v0.1.5: SHA256SUMS 14 lines read; signature 2026-09-16 by 9BC5F15EF100F214; key expiry 2025-03-07 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "jamf-concepts/jamfschool",
+   "version": "0.1.2",
+   "subcause": "expired_since_signing",
+   "sig_created": "2026-03-31",
+   "key_expires": "2026-09-25",
+   "signing_fpr": "B71CF16E8BC2E5767AE3050B3973A2BAAACD4DE2",
+   "primary_fpr": "B71CF16E8BC2E5767AE3050B3973A2BAAACD4DE2",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/j/jamf-concepts/provider-1758819780.asc",
+    "keys/j/jamf-concepts/provider-1789665826.asc",
+    "keys/j/jamf-concepts/provider-1791289980.asc"
+   ],
+   "agree": true,
+   "note": "jamf-concepts/jamfschool v0.1.2: SHA256SUMS 14 lines read; signature 2026-03-31 by B71CF16E8BC2E576; key expiry 2026-09-25 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "jamf-concepts/jsctfprovider",
+   "version": "0.1.8",
+   "subcause": "expired_since_signing",
+   "sig_created": "2026-08-21",
+   "key_expires": "2026-09-25",
+   "signing_fpr": "B71CF16E8BC2E5767AE3050B3973A2BAAACD4DE2",
+   "primary_fpr": "B71CF16E8BC2E5767AE3050B3973A2BAAACD4DE2",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/j/jamf-concepts/provider-1758819780.asc",
+    "keys/j/jamf-concepts/provider-1789665826.asc",
+    "keys/j/jamf-concepts/provider-1791289980.asc"
+   ],
+   "agree": true,
+   "note": "jamf-concepts/jsctfprovider v0.1.8: SHA256SUMS 14 lines read; signature 2026-08-21 by B71CF16E8BC2E576; key expiry 2026-09-25 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "matthewbaggett/git",
+   "version": "0.1.1",
+   "subcause": "expired_since_signing",
+   "sig_created": "2022-07-20",
+   "key_expires": "2024-06-11",
+   "signing_fpr": "0DABEDC5C23496E9350BDAE674BAFF55434DA4B2",
+   "primary_fpr": "0DABEDC5C23496E9350BDAE674BAFF55434DA4B2",
+   "sums_lines": 13,
+   "key_files": [
+    "keys/m/matthewbaggett/provider-1714082815.asc"
+   ],
+   "agree": true,
+   "note": "matthewbaggett/git v0.1.1: SHA256SUMS 13 lines read; signature 2022-07-20 by 0DABEDC5C23496E9; key expiry 2024-06-11 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "openfga/openfga",
+   "version": "0.5.2",
+   "subcause": "signed_after_key_expiry",
+   "sig_created": "2026-11-17",
+   "key_expires": "2025-12-31",
+   "signing_fpr": "13162E4D7C60AFA9E591D033580FB48D4AC22BBF",
+   "primary_fpr": "13162E4D7C60AFA9E591D033580FB48D4AC22BBF",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/o/openfga/openfga/provider-1749237032.asc"
+   ],
+   "agree": true,
+   "note": "openfga/openfga v0.5.2: SHA256SUMS 14 lines read; signature 2026-11-17 by 13162E4D7C60AFA9; key expiry 2025-12-31 vs as-of 2026-12-25; subcause signed_after_key_expiry matches frozen definition."
+  },
+  {
+   "provider": "rancher/rke",
+   "version": "1.7.5",
+   "subcause": "expired_since_signing",
+   "sig_created": "2025-04-14",
+   "key_expires": "2025-07-02",
+   "signing_fpr": "4CCE5F287729F2DFDDE1045F2EEB0F9AD44A135C",
+   "primary_fpr": "4CCE5F287729F2DFDDE1045F2EEB0F9AD44A135C",
+   "sums_lines": 7,
+   "key_files": [
+    "keys/r/rancher/provider-1782762092.asc",
+    "keys/r/rancher/provider-1782810834.asc"
+   ],
+   "agree": true,
+   "note": "rancher/rke v1.7.5: SHA256SUMS 7 lines read; signature 2025-04-14 by 4CCE5F287729F2DF; key expiry 2025-07-02 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "sapcc/ccloud",
+   "version": "1.6.7",
+   "subcause": "expired_since_signing",
+   "sig_created": "2025-06-19",
+   "key_expires": "2025-09-15",
+   "signing_fpr": "BBD93C46A08651B2ABBAA992920A0427116F5531",
+   "primary_fpr": "BBD93C46A08651B2ABBAA992920A0427116F5531",
+   "sums_lines": 14,
+   "key_files": [
+    "keys/s/sapcc/provider-1720092940.asc"
+   ],
+   "agree": true,
+   "note": "sapcc/ccloud v1.6.7: SHA256SUMS 14 lines read; signature 2025-06-19 by BBD93C46A08651B2; key expiry 2025-09-15 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  },
+  {
+   "provider": "sudoswedenab/sudo",
+   "version": "0.1.1",
+   "subcause": "expired_since_signing",
+   "sig_created": "2025-05-13",
+   "key_expires": "2026-05-13",
+   "signing_fpr": "86ECC7E83D0932866D417F57BB7472BAF5199534",
+   "primary_fpr": "86ECC7E83D0932866D417F57BB7472BAF5199534",
+   "sums_lines": 12,
+   "key_files": [
+    "keys/s/sudoswedenab/sudo/provider-1747206699.asc"
+   ],
+   "agree": true,
+   "note": "sudoswedenab/sudo v0.1.1: SHA256SUMS 12 lines read; signature 2025-05-13 by 86ECC7E83D093286; key expiry 2026-05-13 vs as-of 2026-12-25; subcause expired_since_signing matches frozen definition."
+  }
+ ]
+}

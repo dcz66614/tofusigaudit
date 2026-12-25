@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,hyperref,amsmath}
+\title{TofuSigAudit: A Census of GPG Trust Chains in the OpenTofu Registry}
+\author{TofuSigAudit project}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+OpenTofu verifies provider release checksums against GPG keys submitted to its
+registry, but by default it silently skips validation when no key is
+registered and does not enforce key expiry. We census all 5023 providers
+in the OpenTofu Registry (snapshot commit a84bc44, 2026-12-25), take each
+provider's latest stable version, fetch its SHA256SUMS and detached signature,
+and verify the signature with GnuPG against the registry keyring
+(namespace-level plus provider-level keys, with the hashicorp$\to$opentofu
+effective-namespace mapping). Of 4589 eligible providers,
+76.31\% (3502/4589) cannot pass strict verification: 74.70\% have no registry key at
+all (Track A, silent skip under default settings), 1.26\% have a registered
+key but hard-fail verification (Track B; within the eligible set the only
+class that breaks a default \texttt{tofu init} -- a further 199
+unkeyed providers whose checksum asset 404s break init too, see Results),
+and 0.35\% verify mathematically only under an expired
+or revoked key (Track C, tolerated by default). Among providers that do
+register a key, the conditional defect rate is 6.37\% (74/1161). The
+2025--2026 signature-year subset still shows 54.40\% strict failure, so
+this is not only a stale long-tail effect. We release \texttt{tofu-sig-audit},
+a CLI that audits one provider or a \texttt{.terraform.lock.hcl} before init.
+\end{abstract}
+
+\section{Introduction}
+Provider plugins are executable code fetched at \texttt{tofu init} time. The
+OpenTofu Registry records, per provider version, a SHA256SUMS file and its
+detached GPG signature, and serves signing keys that authors submit to the
+registry repository. Official documentation states two default behaviours
+that define the gap measured here: with
+\texttt{OPENTOFU\_ENFORCE\_GPG\_VALIDATION=false} (the default), validation is
+skipped when the registry holds no key for the provider; with
+\texttt{OPENTOFU\_ENFORCE\_GPG\_EXPIRATION=false} (the default), expired keys
+are not rejected \cite{signing}. The 1.8.0 release notes asked authors to
+submit keys and quoted the resulting ``Signature validation was skipped''
+message \cite{blog18}. What has not been published, to our knowledge from a
+targeted search on 2026-12-25, is how large each failure mode is across the
+whole registry today, measured by actually verifying signatures rather than
+counting key files. The registry's own validation/bump code contains no
+signature verification (read at the snapshot commit), and its
+\texttt{check-provider-gpg} tool only reports key presence, so broken
+signatures are not caught at indexing time.
+
+\section{Method}
+\textbf{Frame.} All 5023 provider files under \texttt{providers/} in
+\texttt{opentofu/registry} at commit
+\texttt{a84bc44} (full hash in SPEC\_FREEZE.md; 2026-12-25T08:21Z),
+parsed read-only \cite{registry}. Latest stable version per provider by strict SemVer
+(prereleases excluded; \texttt{versions\_blacklist.json} entries excluded):
+234 providers have no stable version. Keys are the union of
+\texttt{keys/\{letter\}/\{namespace\}/*.asc} and
+\texttt{keys/\{letter\}/\{namespace\}/\{name\}/*.asc}, matching the registry's
+\texttt{KeyCollection.ListKeys}, with namespace \texttt{hashicorp} mapped to
+\texttt{opentofu} per \texttt{EffectiveNamespace} (hashicorp providers are
+rebuilt and re-signed by OpenTofu). 1161 of 4789 candidate providers
+register at least one key file.
+
+\textbf{Verification.} For each candidate we fetch SHA256SUMS and
+SHA256SUMS.sig (concurrency $\le$32, one retry, HTTP 429 = hard stop; none
+occurred) and run GnuPG detached verification in a fresh homedir importing
+only that provider's registry keys. Expiry is evaluated as of 2026-12-25.
+Classes are mutually exclusive and closed (Table~\ref{tab:leaf}):
+\emph{verified\_valid\_key}; Track A \emph{silent\_skip\_no\_namespace\_key}
+(no key files); Track B \emph{hard\_init\_break} (keys present but
+unknown-issuer, bad signature, or missing signature/checksum asset); Track C
+\emph{verified\_expired\_or\_revoked\_key}, split into
+\emph{signed\_after\_key\_expiry} vs \emph{expired\_since\_signing}.
+SHA256SUMS-404 without keys and network failures are separate non-eligible
+classes, never folded into the headline; any HTTP status other than 200/404
+is a fetch error. (R2 correction: the R1 classifier evaluated expiry as of
+2025-12-25 instead of 2026-12-25, let GnuPG's VALIDSIG line overwrite
+EXPKEYSIG, read the primary fingerprint from the wrong field, and folded one
+HTTP 451 into Track A. All results here are an offline reclassification of
+the cached SHA256SUMS/signature/key assets with the fixed classifier; 8 of
+5023 providers changed class, 7 into Track C. Pilot gates are unchanged.) A stratified pilot (keyed 200 +
+unkeyed 100, seed 10251) passed all preregistered gates before the census:
+fetch failure 0.00\%, design-weighted headline 77.02\%, active
+2025--2026 55.72\%, keyed Track B+C 9.50\% across
+19 namespaces, and a 20/20 dual-path GnuPG re-verification
+(both paths use GnuPG math; disclosed). An 80-case true per-case manual audit
+across leaf classes (full SHA256SUMS, signature packet and key expiry read
+per case, single annotator) agreed 80/80.
+
+\textbf{Statistics.} This is a census, so no sampling CI is reported for the
+headline; we give a namespace-cluster bootstrap CI (descriptive) and a
+domain leave-largest-namespace-out rate. Activity strata use signature
+creation year from the signature packet.
+
+\section{Results}
+\begin{figure}[t]\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig1_tracks.pdf}
+\caption{Leaf classes as \% of 4589 eligible providers (latest stable
+version, census 2026-12-25).}
+\end{figure}
+\begin{table}[t]\centering
+\begin{tabular}{lrr}\toprule
+Class & k & \% of eligible\\\midrule
+Verified valid key & 1087 & 23.69\%\\
+Track A: silent skip (no key) & 3428 & 74.70\%\\
+Track B: hard init break & 58 & 1.26\%\\
+Track C: expired/revoked key & 16 & 0.35\%\\\midrule
+Eligible total & 4589 & 100.00\%\\
+No stable version & 234 & --\\
+SHA256SUMS missing, no key & 199 & --\\
+Fetch error & 1 & --\\\bottomrule
+\end{tabular}
+\caption{Closed leaf-class counts over the 5023-provider frame.}
+\label{tab:leaf}
+\end{table}
+
+The headline strict-trust failure rate is 76.31\% (3502/4589; namespace-cluster
+bootstrap 95\% CI 72.27--79.82\%, 3461 clusters; dropping the
+largest namespace, opentofu (78 eligible), gives 77.61\%). Track A
+dominates: 3428/4589 providers register no key, so default \texttt{tofu init}
+installs them with checksum self-consistency only. Track B, the class that
+actually breaks default init, is 58/4589: subcauses are unknown-issuer
+31, missing checksum asset 25, missing signature asset
+2, bad signature 0. Track C is 16/4589 (signed after key expiry
+6; expired since signing 10; revoked 0).
+Conditioning on registering a key does not make the chain sound: B+C is
+6.37\% (74/1161) of keyed eligible providers.
+
+By signature year, strict failure is 54.40\% in 2025--2026
+(1112/2044), 86.86\% in 2023--2024 (886/1020) and 98.56\% in
+$\le$2022 (1435/1456): recent releases are better, but a majority of
+recently-signed latest versions still cannot pass strict verification,
+driven by unregistered keys rather than broken signatures. The
+hashicorp+opentofu namespaces are 1.31\% strict-failing (2/153);
+community namespaces are 78.90\% (3500/4436). Signature year is unknown for
+69 eligible providers (missing\_sig\_asset\_with\_key 2, no\_registry\_key 2, sig\_asset\_missing\_no\_key 40, sums\_missing 25; the 2 no-registry-key cases have a
+saltpack-format and a 1-byte signature file respectively), all strict-failing.
+Checksum-asset 404s total 224 (25 keyed, counted in
+Track B; 199 unkeyed, non-eligible): they are dead release
+assets, not GPG-chain defects, and the unkeyed ones also break default init.
+Excluding them, pure GPG-chain Track B is 33/4589 and the keyed conditional
+defect rate is 4.31\% (49/1136); counting unkeyed checksum-404s
+as broken instead gives 77.30\% (3701/4788). Every hashicorp provider is
+mirrored under opentofu (rebuilt/re-signed); dropping the 75 hashicorp copies
+gives 77.56\% (3501/4514) and a keyed conditional rate of 6.72\%.
+Removing expired-since-signing from the headline gives 76.10\%. Manski
+bounds over the 1 genuinely unknown fetch-error case are
+76.30--76.32\% (checksum-missing-no-key providers are known
+no-key and could never pass strict verification, so they are not unknowns).
+
+\section{Discussion}
+Three different problems hide inside one headline. Track A is an enrolment
+problem: authors never submitted keys, a known consequence of the registry
+fork, and the fix is submission plus eventually flipping the enforcement
+default. Track B is a maintenance problem: a key was submitted, so tofu
+enforces verification, but the latest release is signed by a different key,
+or its release assets have vanished; these providers fail closed for every
+new user and are individually actionable. Track C is a lifecycle problem:
+keys expire on 1--2 year horizons while providers keep releasing; the
+signed-after-expiry subset is the hard quality defect, whereas
+expired-since-signing mostly marks old latest releases. Any enforcement
+flip that does not first burn down Track B and signed-after-expiry would
+break working configurations, which is presumably why both defaults remain
+off. The CLI shipped with this census lets a team measure its own exposure
+from \texttt{.terraform.lock.hcl} before enabling enforcement.
+
+\textbf{Limitations.} Single-day snapshot; latest stable version only
+(pinned older versions may differ); provider zip binaries not downloaded, so
+checksum-to-binary consistency is unmeasured; signature-year strata are
+unavailable when the signature asset is missing; manual audit is a single
+annotator; novelty search was targeted, not systematic; key files that fail
+to parse would surface as unknown-issuer rather than a separate class.
+Verification uses GnuPG, whereas OpenTofu itself uses Go's
+ProtonMail/go-crypto/openpgp; the two can differ on legacy algorithms,
+subkey binding and expiry handling, and no \texttt{tofu init} or Go-side
+spot check was run (neither binary was available in the census environment),
+so Track B/C membership is GnuPG-verdict membership. No claim is made that unverified providers contain malicious code, or that
+lock-file hash pinning does not mitigate re-install risk.
+
+\section{Conclusion}
+Strict GPG verification would fail for 76.31\% of OpenTofu Registry providers
+at their latest stable version, mostly because no key is registered, but
+6.37\% of keyed providers also hard-break or rely on expired keys.
+Measuring the three tracks separately turns a vague ``signing is incomplete''
+into three actionable queues.
+
+\begin{thebibliography}{9}
+\bibitem{signing} OpenTofu, Plugin Signing documentation (accessed
+2026-12-25). \url{https://github.com/opentofu/opentofu/blob/main/website/docs/cli/plugins/signing.mdx}
+\bibitem{blog18} OpenTofu, ``OpenTofu 1.8.0 is out'', 2024-07-29 (accessed
+2026-12-25). \url{https://opentofu.org/blog/opentofu-1-8-0/}
+\bibitem{registry} OpenTofu Registry repository, commit a84bc44 (accessed
+2026-12-25). \url{https://github.com/opentofu/registry}
+\end{thebibliography}
+\end{document}

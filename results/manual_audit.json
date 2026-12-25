@@ -1,0 +1,649 @@
+{
+ "n": 80,
+ "agree": 80,
+ "seed": 10254,
+ "annotator": "single, LLM-assisted",
+ "clopper_pearson_upper95_disagreement": 0.036754197779982345,
+ "cases": [
+  {
+   "provider": "solcreek/kinsta",
+   "version": "0.1.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "solcreek/kinsta v0.1.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 758703AE6300C3EE; sig 2026-11-09; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "hashicorp/logentries",
+   "version": "1.0.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "hashicorp/logentries v1.0.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 0C0AF313E5FD9F80; sig 2023-11-17; key expiry none; SHA256SUMS 5 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "terraform-provider-concourse/concourse",
+   "version": "8.2.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "terraform-provider-concourse/concourse v8.2.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 3BA5353D6C041A26; sig 2026-10-26; key expiry 2027-11-07; SHA256SUMS 4 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "valgridhq/valgrid",
+   "version": "0.2.2",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "valgridhq/valgrid v0.2.2: leaf verified_valid_key/valid; 1 registry key file(s); issuer 1AF2D4DED065033F; sig 2026-12-24; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "authress/authress",
+   "version": "2.0.66",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "authress/authress v2.0.66: leaf verified_valid_key/valid; 1 registry key file(s); issuer C27F1C61760FF418; sig 2026-12-24; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "aminparsa18/flare",
+   "version": "0.1.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "aminparsa18/flare v0.1.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer CBD2013E50858323; sig 2026-10-10; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "abtme/apicp",
+   "version": "0.6.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "abtme/apicp v0.6.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer EF148547E8F79637; sig 2026-12-15; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "hashicorp/azurestack",
+   "version": "1.0.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "hashicorp/azurestack v1.0.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 0C0AF313E5FD9F80; sig 2023-11-17; key expiry none; SHA256SUMS 10 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "abtme/hetrixtools",
+   "version": "0.1.1",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "abtme/hetrixtools v0.1.1: leaf verified_valid_key/valid; 1 registry key file(s); issuer EF148547E8F79637; sig 2026-12-11; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "caberdo/openmetadata",
+   "version": "0.3.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "caberdo/openmetadata v0.3.0: leaf verified_valid_key/valid; 2 registry key file(s); issuer DFE36652ADCC2259; sig 2026-12-04; key expiry none; SHA256SUMS 7 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "netascode/iosxe",
+   "version": "0.2.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "netascode/iosxe v0.2.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 48630DA58CAFD6C0; sig 2023-06-29; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "mcfitz2/pbs",
+   "version": "0.2.2",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "mcfitz2/pbs v0.2.2: leaf verified_valid_key/valid; 1 registry key file(s); issuer 93E8686D01C20787; sig 2026-12-14; key expiry none; SHA256SUMS 6 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "iilei/idgen",
+   "version": "1.1.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "iilei/idgen v1.1.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer E47E882C7D4400F1; sig 2026-11-08; key expiry 2029-11-07; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "mwalser/iothub",
+   "version": "1.2.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "mwalser/iothub v1.2.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 44AACF52EB76C42F; sig 2026-09-10; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "jlec/turing-pi-bmc",
+   "version": "0.0.4",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "jlec/turing-pi-bmc v0.0.4: leaf verified_valid_key/valid; 1 registry key file(s); issuer FE007B07F3DCB6D4; sig 2023-04-25; key expiry 2030-12-13; SHA256SUMS 5 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "spotinst/spotinst",
+   "version": "1.244.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "spotinst/spotinst v1.244.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer D356E7D693D0F6BA; sig 2026-12-04; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "hashicorp/softlayer",
+   "version": "0.0.1",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "hashicorp/softlayer v0.0.1: leaf verified_valid_key/valid; 1 registry key file(s); issuer 0C0AF313E5FD9F80; sig 2023-11-17; key expiry none; SHA256SUMS 5 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "opentofu/mso",
+   "version": "0.1.1",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "opentofu/mso v0.1.1: leaf verified_valid_key/valid; 1 registry key file(s); issuer 0C0AF313E5FD9F80; sig 2023-11-17; key expiry none; SHA256SUMS 5 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "filipegalo/omada",
+   "version": "0.4.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "filipegalo/omada v0.4.0: leaf verified_valid_key/valid; 1 registry key file(s); issuer 202B7345A8340F13; sig 2026-09-11; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "auth0/auth0",
+   "version": "1.66.0",
+   "leaf": "verified_valid_key",
+   "subcause": "valid",
+   "agree": true,
+   "note": "auth0/auth0 v1.66.0: leaf verified_valid_key/valid; 3 registry key file(s); issuer 17E31F255FD70B72; sig 2026-12-21; key expiry 2027-11-16; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "streamdal/batchsh",
+   "version": "0.1.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "streamdal/batchsh v0.1.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer E2B941FAF51C8200; sig 2023-02-03; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "plukevdh/dmsnitch",
+   "version": "0.1.5",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "plukevdh/dmsnitch v0.1.5: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 54E8C0807A8EF6B2; sig 2023-05-16; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "coveord/aws",
+   "version": "5.100.10",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "sig_asset_missing_no_key",
+   "agree": true,
+   "note": "coveord/aws v5.100.10: leaf silent_skip_no_namespace_key/sig_asset_missing_no_key; 0 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 3 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "replicatedhq/replicated",
+   "version": "0.2.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "replicatedhq/replicated v0.2.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer F2D182B573CA1F41; sig 2024-07-26; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "invidian/gpg",
+   "version": "0.3.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "invidian/gpg v0.3.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer CEBABB44587E3AE2; sig 2022-02-03; key expiry none; SHA256SUMS 11 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "ashevc/aws",
+   "version": "1.0.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "ashevc/aws v1.0.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer E4512A58014F74C6; sig 2022-12-02; key expiry none; SHA256SUMS 3 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "cofyc/dnspod",
+   "version": "2.0.4",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "cofyc/dnspod v2.0.4: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 3C97EB6D1431EC28; sig 2022-09-05; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "timeplus-io/timeplus",
+   "version": "0.2.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "timeplus-io/timeplus v0.2.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 388B9D872AD30CF6; sig 2025-12-11; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "b-social/camunda",
+   "version": "0.0.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "b-social/camunda v0.0.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 67B9EDCACD05DFB5; sig 2022-01-13; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "mediwareinc/argocd",
+   "version": "2.2.6",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "mediwareinc/argocd v2.2.6: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer E11C02B10D0D735A; sig 2022-03-11; key expiry none; SHA256SUMS 4 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "silvercory/sealedsecrets",
+   "version": "0.0.7",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "silvercory/sealedsecrets v0.0.7: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 2CD37DA9FC729AF3; sig 2022-09-05; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "fd008/awsutils",
+   "version": "1.8.6",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "fd008/awsutils v1.8.6: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 44FC45C484A4A0E4; sig 2025-10-04; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "samm-git/aws",
+   "version": "3.20.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "samm-git/aws v3.20.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer AE432792D0DD946E; sig 2020-12-04; key expiry none; SHA256SUMS 1 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "vravind1/openai",
+   "version": "0.2.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "vravind1/openai v0.2.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 921B10D0D1D1A461; sig 2023-06-16; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "leodotcloud/virtualbox",
+   "version": "0.0.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "leodotcloud/virtualbox v0.0.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer EE69CC6FF2D5B6A5; sig 2021-09-21; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "rxmg/openvpncloud",
+   "version": "0.0.2",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "rxmg/openvpncloud v0.0.2: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 5D2B7F00998C7F62; sig 2022-03-07; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "salomvary/herokuas",
+   "version": "0.0.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "salomvary/herokuas v0.0.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 2BC533A4E5692888; sig 2022-11-25; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "tenstad/remote",
+   "version": "0.2.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "tenstad/remote v0.2.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 2293449FFF8911D6; sig 2025-08-02; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "adamlovattdevops/bitbucket",
+   "version": "2.18.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "adamlovattdevops/bitbucket v2.18.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 1891CD7C1C58DF8D; sig 2022-05-25; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "indent-tf-testing/indent-alpha",
+   "version": "0.0.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "indent-tf-testing/indent-alpha v0.0.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 5589EBDB117F6420; sig 2023-01-10; key expiry none; SHA256SUMS 2 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "thulasirajkomminar/cratedb",
+   "version": "1.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "thulasirajkomminar/cratedb v1.0.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 041737300A72ED1B; sig 2026-07-10; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "netascode/nxos",
+   "version": "0.24.2",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "netascode/nxos v0.24.2: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 974C06066198C482; sig 2026-12-22; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "wesleykirkland/urllo",
+   "version": "1.4.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "wesleykirkland/urllo v1.4.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 43BF6EC8541B3D94; sig 2026-10-05; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "drfaust92/google",
+   "version": "4.16.4",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "drfaust92/google v4.16.4: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "loafoe/helm",
+   "version": "2.9.0",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "loafoe/helm v2.9.0: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "isometry/keychain",
+   "version": "0.4.1",
+   "leaf": "hard_init_break",
+   "subcause": "missing_sig_asset_with_key",
+   "agree": true,
+   "note": "isometry/keychain v0.4.1: leaf hard_init_break/missing_sig_asset_with_key; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 2 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "thulasirajkomminar/influxdb",
+   "version": "2.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "thulasirajkomminar/influxdb v2.0.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 041737300A72ED1B; sig 2026-07-10; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "kislerdm/awsamplify",
+   "version": "1.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "kislerdm/awsamplify v1.0.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 6FCDBC732C8D3E88; sig 2021-07-27; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "port-labs/port-labs",
+   "version": "10.1.1",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "port-labs/port-labs v10.1.1: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "sumicare/bootc",
+   "version": "1.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "sumicare/bootc v1.0.0: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "mattbusel/tensorust",
+   "version": "0.1.0",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "mattbusel/tensorust v0.1.0: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "equinix/equinix",
+   "version": "5.4.1",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "equinix/equinix v5.4.1: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer DEBB5E33477FBF29; sig 2026-12-02; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "apparentlymart/javascript",
+   "version": "0.0.1",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "apparentlymart/javascript v0.0.1: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer A7540C5D8452BDA1; sig 2020-07-10; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "nint8835/gatsby",
+   "version": "1.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "nint8835/gatsby v1.0.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer F738BE624FDA9BAD; sig 2021-03-07; key expiry none; SHA256SUMS 11 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "sflab-io/homelab",
+   "version": "0.5.0",
+   "leaf": "hard_init_break",
+   "subcause": "sums_missing",
+   "agree": true,
+   "note": "sflab-io/homelab v0.5.0: leaf hard_init_break/sums_missing; 1 registry key file(s); issuer None; sig no-sig; key expiry none; SHA256SUMS 0 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "binlab/uptimerobot",
+   "version": "0.5.2",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "binlab/uptimerobot v0.5.2: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 6CCE94484A26D7F8; sig 2021-08-20; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "netopschic/gns3",
+   "version": "3.0.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "netopschic/gns3 v3.0.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 6DC4F58CC877B130; sig 2026-07-10; key expiry none; SHA256SUMS 4 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "matthewbaggett/ssh",
+   "version": "0.1.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "matthewbaggett/ssh v0.1.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer 4959913940B45435; sig 2024-01-20; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "vnpaycloud-console/vnpaycloud",
+   "version": "2.4.0",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "vnpaycloud-console/vnpaycloud v2.4.0: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer FB1F077EEA853705; sig 2026-11-10; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "public-cloud-wl/google",
+   "version": "5.17.6",
+   "leaf": "hard_init_break",
+   "subcause": "unknown_issuer_key",
+   "agree": true,
+   "note": "public-cloud-wl/google v5.17.6: leaf hard_init_break/unknown_issuer_key; 1 registry key file(s); issuer F9D0C6EA0CACD683; sig 2024-03-15; key expiry none; SHA256SUMS 2 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "change-engine/slack-app",
+   "version": "0.2.1",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "signed_after_key_expiry",
+   "agree": true,
+   "note": "change-engine/slack-app v0.2.1: leaf verified_expired_or_revoked_key/signed_after_key_expiry; 1 registry key file(s); issuer 5340E6D878FC9119; sig 2026-09-16; key expiry 2025-03-07; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "change-engine/git",
+   "version": "0.5.0",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "signed_after_key_expiry",
+   "agree": true,
+   "note": "change-engine/git v0.5.0: leaf verified_expired_or_revoked_key/signed_after_key_expiry; 1 registry key file(s); issuer 5340E6D878FC9119; sig 2026-11-04; key expiry 2025-03-07; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "change-engine/keycutter",
+   "version": "0.2.0",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "signed_after_key_expiry",
+   "agree": true,
+   "note": "change-engine/keycutter v0.2.0: leaf verified_expired_or_revoked_key/signed_after_key_expiry; 1 registry key file(s); issuer 5340E6D878FC9119; sig 2026-12-06; key expiry 2025-03-07; SHA256SUMS 10 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "matthewbaggett/git",
+   "version": "0.1.1",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "expired_since_signing",
+   "agree": true,
+   "note": "matthewbaggett/git v0.1.1: leaf verified_expired_or_revoked_key/expired_since_signing; 1 registry key file(s); issuer 74BAFF55434DA4B2; sig 2022-07-20; key expiry 2024-06-11; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "rancher/rke",
+   "version": "1.7.5",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "expired_since_signing",
+   "agree": true,
+   "note": "rancher/rke v1.7.5: leaf verified_expired_or_revoked_key/expired_since_signing; 2 registry key file(s); issuer 2EEB0F9AD44A135C; sig 2025-04-14; key expiry 2025-07-02; SHA256SUMS 7 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "change-engine/pbkdf2",
+   "version": "0.2.6",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "signed_after_key_expiry",
+   "agree": true,
+   "note": "change-engine/pbkdf2 v0.2.6: leaf verified_expired_or_revoked_key/signed_after_key_expiry; 1 registry key file(s); issuer 5340E6D878FC9119; sig 2026-09-16; key expiry 2025-03-07; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "brightbox/brightbox",
+   "version": "3.4.4",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "expired_since_signing",
+   "agree": true,
+   "note": "brightbox/brightbox v3.4.4: leaf verified_expired_or_revoked_key/expired_since_signing; 1 registry key file(s); issuer 86A01C78D276AC7C; sig 2023-11-16; key expiry 2025-07-22; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "change-engine/slack-token",
+   "version": "0.1.5",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "signed_after_key_expiry",
+   "agree": true,
+   "note": "change-engine/slack-token v0.1.5: leaf verified_expired_or_revoked_key/signed_after_key_expiry; 1 registry key file(s); issuer 5340E6D878FC9119; sig 2026-09-16; key expiry 2025-03-07; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "sapcc/ccloud",
+   "version": "1.6.7",
+   "leaf": "verified_expired_or_revoked_key",
+   "subcause": "expired_since_signing",
+   "agree": true,
+   "note": "sapcc/ccloud v1.6.7: leaf verified_expired_or_revoked_key/expired_since_signing; 1 registry key file(s); issuer 920A0427116F5531; sig 2025-06-19; key expiry 2025-09-15; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "memdealer/ldap",
+   "version": "1.0.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "memdealer/ldap v1.0.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 6F2BE907BE83DFAD; sig 2022-12-22; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "souf989/postgrestable",
+   "version": "0.0.6",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "souf989/postgrestable v0.0.6: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 7BC962B24035CD44; sig 2022-01-26; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "tema-ai/codeclimate",
+   "version": "1.0.4",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "tema-ai/codeclimate v1.0.4: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer F0BD753192D3946B; sig 2022-06-28; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "cloudboltsoftware/onefuse",
+   "version": "1.50.2",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "cloudboltsoftware/onefuse v1.50.2: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 1C64CD4572734EEA; sig 2025-06-23; key expiry none; SHA256SUMS 12 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "danitso/proxmox",
+   "version": "0.4.4",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "danitso/proxmox v0.4.4: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer BB71E0856BE1D109; sig 2021-02-18; key expiry none; SHA256SUMS 11 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "nobbs/sops",
+   "version": "0.3.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "nobbs/sops v0.3.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer C1C43D411BCE9887; sig 2026-07-23; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "dedunumax/awslambda",
+   "version": "1.0.13",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "dedunumax/awslambda v1.0.13: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer F0943AE9A208519E; sig 2022-02-14; key expiry none; SHA256SUMS 14 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "chippiewill/k8s",
+   "version": "0.2.1",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "chippiewill/k8s v0.2.1: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 292C2C138F7DAE39; sig 2021-01-27; key expiry none; SHA256SUMS 1 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "ackers-bud/zip2b64",
+   "version": "1.0.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "ackers-bud/zip2b64 v1.0.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 08B8C8998790B925; sig 2023-05-29; key expiry none; SHA256SUMS 15 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "smutel/centreon",
+   "version": "0.0.3",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "smutel/centreon v0.0.3: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 829C1533E59B9C5F; sig 2020-10-11; key expiry none; SHA256SUMS 5 lines read in full; classification matches frozen definition."
+  },
+  {
+   "provider": "flungo/stalwart",
+   "version": "0.2.0",
+   "leaf": "silent_skip_no_namespace_key",
+   "subcause": "no_registry_key",
+   "agree": true,
+   "note": "flungo/stalwart v0.2.0: leaf silent_skip_no_namespace_key/no_registry_key; 0 registry key file(s); issuer 88CF06FB877D9615; sig 2026-08-02; key expiry none; SHA256SUMS 13 lines read in full; classification matches frozen definition."
+  }
+ ]
+}
